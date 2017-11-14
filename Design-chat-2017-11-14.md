@@ -1,21 +1,25 @@
 # now
 
+```
 /lib
   /minitest_to_rspec
     /expression_builders
-    
+``` 
     
 # A - basically leave it as is, but add: rspec + minitest
 
+```
 /lib
   /minitest_to_rspec
     /rspec
     /minitest
     /model
     /subprocessors
-   
+```
+
 # B
 
+```
 /lib
   /minitest_to_rspec
     /rspec
@@ -43,5 +47,5 @@
       processor.rb
       /subprocessors
       /model
-    
+```
     
